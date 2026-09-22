@@ -9,7 +9,7 @@ export const projects = [
     tech: ['FastAPI', 'Angular', 'PostgreSQL', 'RAG'],
     github: 'https://github.com/devluccalima/system-ai',
     demo: '',
-    status: 'Em desenvolvimento',
+    status: 'Concluído',
     featured: true,
   },
   {
@@ -43,7 +43,7 @@ export const projects = [
     tech: ['TypeScript', 'React Native', 'Expo', 'Python', 'Flask', 'PostgreSQL', 'Docker'],
     github: 'https://github.com/devluccalima/controle-financeiro-saas',
     demo: '',
-    status: '90% concluído',
+    status: 'Concluído',
   },
   
 ]
