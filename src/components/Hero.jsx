@@ -56,15 +56,15 @@ export default function Hero() {
           variants={item}
           className="text-lg sm:text-2xl font-medium text-primary mb-6"
         >
-          Desenvolvedor Full Stack | Backend &amp; Arquitetura
+          Desenvolvedor Full Stack | Python, React e PostgreSQL
         </motion.p>
 
         <motion.p
           variants={item}
           className="text-base sm:text-lg text-text-muted max-w-xl mb-10 leading-relaxed"
         >
-          Construindo soluções escaláveis com foco em APIs, arquitetura de software
-          e automação de processos.
+          Desenvolvo sistemas corporativos de ponta a ponta, do banco de dados ao
+          deploy, e automações que já estão em produção.
         </motion.p>
 
         <motion.div variants={item} className="flex flex-wrap items-center justify-center gap-4">
