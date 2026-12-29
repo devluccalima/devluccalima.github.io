@@ -5,22 +5,22 @@ const categories = [
   {
     title: 'Backend',
     icon: Server,
-    skills: ['Java', 'Spring Boot', 'Python', 'FastAPI', 'Node.js (Express)', 'Flask', 'APIs RESTful'],
+    skills: ['Python', 'Flask', 'FastAPI', 'SQLAlchemy', 'APIs REST', 'JWT', 'Java', 'Spring Boot'],
   },
   {
-    title: 'Frontend',
+    title: 'Frontend e Mobile',
     icon: Layout,
-    skills: ['Angular', 'React', 'TypeScript', 'JavaScript', 'TailwindCSS'],
+    skills: ['React', 'TypeScript', 'JavaScript', 'Angular', 'React Native', 'TailwindCSS'],
   },
   {
     title: 'Banco de Dados',
     icon: Database,
-    skills: ['PostgreSQL', 'MySQL', 'SQL Server', 'OracleSQL', 'SQLAlchemy'],
+    skills: ['PostgreSQL', 'Oracle Database', 'SQL Server', 'Pandas'],
   },
   {
-    title: 'DevOps & Arquitetura',
+    title: 'DevOps e Automação',
     icon: GitBranch,
-    skills: ['Docker', 'Git', 'Clean Architecture', 'SOLID', 'Microsserviços', 'JWT', 'Nginx'],
+    skills: ['Docker', 'Linux', 'Nginx', 'GitHub Actions', 'Git', 'pytest', 'PowerShell', 'Microsoft Graph API'],
   },
 ]
 

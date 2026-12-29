@@ -5,9 +5,9 @@ export const projects = [
     name: 'System IA',
     tag: 'Projeto Principal',
     description:
-      'Assistente pessoal de IA com grafo de conhecimento, memória de longo prazo e RAG, construído com foco em arquitetura escalável.',
-    tech: ['FastAPI', 'Angular', 'PostgreSQL', 'RAG'],
-    github: 'https://github.com/devluccalima/system-ai',
+      'Assistente pessoal de IA que roda localmente, sem enviar dados para fora. Responde em tempo real e guarda o histórico das conversas.',
+    tech: ['FastAPI', 'Angular', 'TypeScript', 'PostgreSQL', 'Ollama', 'Docker'],
+    github: 'https://github.com/devluccalima/system-ai-web',
     demo: '',
     status: 'Concluído',
     featured: true,
@@ -17,8 +17,19 @@ export const projects = [
     name: 'SCC - Sistema Controle de Combustível',
     tag: 'Sistema Web Corporativo',
     description:
-      'Modelo E2E desenvolvido para substituir um processo manual em planilhas Excel por um sistema web completo, trazendo automação e confiabilidade para a operação.',
-    tech: ['Python', 'Flask', 'PostgreSQL', 'React', 'Docker', 'Nginx', 'gunicorn', 'REST API'],
+      'Sistema em produção que substituiu planilhas na gestão financeira e operacional de uma frota de 10 veículos, com aprovações, dashboards e relatórios fiscais automáticos.',
+    tech: ['Python', 'Flask', 'PostgreSQL', 'React', 'Docker', 'Nginx', 'GitHub Actions'],
+    github: null, // repositório privado
+    demo: null,
+    status: 'Privado',
+  },
+  {
+    id: 'automacao-m365',
+    name: 'Automação do Microsoft 365',
+    tag: 'Automação Corporativa',
+    description:
+      'Identifica contas de e-mail inativas, bloqueia o acesso e libera as licenças, com travas para não afetar contas em uso. Já recuperou mais de 60 licenças.',
+    tech: ['Python', 'PowerShell', 'Pandas', 'Microsoft Graph API', 'Exchange Online'],
     github: null, // repositório privado
     demo: null,
     status: 'Privado',
@@ -43,7 +54,7 @@ export const projects = [
     tech: ['TypeScript', 'React Native', 'Expo', 'Python', 'Flask', 'PostgreSQL', 'Docker'],
     github: 'https://github.com/devluccalima/controle-financeiro-saas',
     demo: '',
-    status: 'Concluído',
+    status: 'Em desenvolvimento',
   },
   
 ]

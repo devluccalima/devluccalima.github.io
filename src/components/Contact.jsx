@@ -6,8 +6,8 @@ const contacts = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'dev.luccalima@gmail.com',
-    href: 'mailto:dev.luccalima@gmail.com',
+    value: 'luccarnl@gmail.com',
+    href: 'mailto:luccarnl@gmail.com',
   },
   {
     icon: LinkedinIcon,

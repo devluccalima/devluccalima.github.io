@@ -32,7 +32,7 @@ export default function About() {
             Foi ali que nasceu meu interesse por desenvolvimento: entender um problema de perto e depois construir a solução para ele.
           </p>
           <p>
-            Atualmente atuo na área de suporte, conciliando atividades de infraestrutura e desenvolvimento de sistemas. 
+            Atualmente sou Técnico de TI e concilio desenvolvimento de sistemas, automação e infraestrutura. 
             Fui responsável por projetar e desenvolver o Sistema de Controle de Combustível (SCC) desde sua concepção, criando uma
             aplicação Full Stack hoje em produção que substituiu processos manuais baseados em planilhas por uma solução
             completa para a gestão financeira e operacional de frotas corporativas.
